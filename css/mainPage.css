@@ -1,0 +1,352 @@
+:root {
+    --body-bg: #f5f6f7;
+    --nav-bg: #ffffff;
+    --card-bg: #ffffff;
+    --header-bg: #fafafa;
+    --text-primary: #222222;
+    --text-secondary: #555555;
+    --text-muted: #888888;
+    --border-color: #eeeeee;
+    --shadow-nav: rgba(0, 0, 0, 0.05);
+    --shadow-item: rgba(0, 0, 0, 0.04);
+}
+
+html:has(#dark-mode-toggle:checked) {
+    --body-bg: #121212;
+    --nav-bg: #1e1e1e;
+    --card-bg: #1e1e1e;
+    --header-bg: #2d2d2d;       
+    --text-primary: #ffffff;   
+    --text-secondary: #cccccc;  
+    --text-muted: #aaaaaa;
+    --border-color: #333333;
+    --shadow-nav: rgba(0, 0, 0, 0.3);
+    --shadow-item: rgba(0, 0, 0, 0.4);
+}
+
+
+:has(#dark-mode-toggle:checked) {
+    --body-bg: #121212;
+    --text-primary: #ffffff;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--body-bg);
+    color: var(--text-primary);
+    min-height: 100vh;
+    padding-top: 100px;
+    padding-bottom: 80px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar { 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%; 
+    background-color: #ffffff; 
+    padding: 15px 0; 
+    display: flex; 
+    justify-content: center; 
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05); 
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.nav-container { 
+    width: 100%; 
+    max-width: 800px; 
+    margin: 0 auto;
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 0 20px; 
+    box-sizing: border-box; 
+    background-color: transparent !important; 
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff5722;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 25px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff5722;
+}
+
+.hide-dark-check {
+    display: none;
+}
+
+.theme-switch-btn {
+    cursor: pointer;
+    font-size: 20px;
+    margin-left: 25px;
+    user-select: none;
+    transition: transform 0.2s;
+}
+
+.theme-switch-btn::before {
+    content: "🌙";
+}
+
+#dark-mode-toggle:checked + .theme-switch-btn::before {
+    content: "☀️";
+}
+
+
+.main-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.badge {
+    align-self: flex-start;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #ffffff;
+    border-radius: 4px;
+    margin-bottom: 2px;
+}
+
+.badge-hot {
+    background-color: #ef4444;
+}
+
+.badge-sale {
+    background-color: #f59e0b;
+}
+
+.badge-suggest {
+    background-color: #3b82f6;
+}
+.badge-read {
+    background-color: #888888;
+}
+
+.badge-new {
+    background-color: lime;
+}
+
+.category-item {
+    background: var(--card-bg);
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px var(--shadow-item);
+    overflow: hidden;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.category-item input[type="checkbox"] {
+    display: none;
+}
+
+.category-header {
+    display: block;
+    padding: 18px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-primary);     
+    background-color: var(--header-bg); 
+    cursor: pointer;
+    border-bottom: 1px solid var(--border-color);
+    user-select: none;
+    position: relative;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.category-header::after {
+    content: '▼';
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: var(--text-muted);
+    transition: transform 0.2s;
+}
+
+.category-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+.category-item input[type="checkbox"]:checked ~ .category-content {
+    max-height: 1000px;
+    transition: max-height 0.5s ease-in;
+}
+
+.category-item input[type="checkbox"]:checked ~ .category-header::after {
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.book-grid {
+    padding: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.book-card {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.book-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.book-card img:hover {
+    transform: scale(1.04);
+}
+
+.book-price {
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #b91c1c;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #222;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 999;
+}
+
+footer p {
+    color: #fff;
+    font-size: 14px;
+}
+
+.hide-like-check {
+    display: none;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 8px;
+    padding: 0 4px;
+    width: 100%;
+}
+
+.heart-btn {
+    cursor: pointer;
+    font-size: 20px;
+    transition: transform 0.2s;
+}
+
+.heart-btn::before {
+    content: "🤍";
+}
+
+.heart-btn:hover {
+    transform: scale(1.2);
+}
+
+#like-doraemon:checked ~ .main-container label[for="like-doraemon"]::before,
+#like-conan:checked ~ .main-container label[for="like-conan"]::before,
+#like-harry:checked ~ .main-container label[for="like-harry"]::before,
+#like-richdad:checked ~ .main-container label[for="like-richdad"]::before,
+#like-psychology:checked ~ .main-container label[for="like-psychology"]::before,
+#like-thinkgrow:checked ~ .main-container label[for="like-thinkgrow"]::before,
+#like-hieuvetraitim:checked ~ .main-container label[for="like-hieuvetraitim"]::before,
+#like-nhagiakim:checked ~ .main-container label[for="like-nhagiakim"]::before,
+#like-thinkingfast:checked ~ .main-container label[for="like-thinkingfast"]::before,
+#like-atomichabits:checked ~ .main-container label[for="like-atomichabits"]::before,
+#like-dacnhantam:checked ~ .main-container label[for="like-dacnhantam"]::before,
+#like-kheoannoi:checked ~ .main-container label[for="like-kheoannoi"]::before {
+    content: "❤️";
+}
+
+.wishlist-section .book-card {
+    display: none;
+}
+
+#like-doraemon:checked ~ .main-container .fav-doraemon { display: block; }
+#like-conan:checked ~ .main-container .fav-conan { display: block; }
+#like-harry:checked ~ .main-container .fav-harry { display: block; }
+#like-richdad:checked ~ .main-container .fav-richdad { display: block; }
+#like-psychology:checked ~ .main-container .fav-psychology { display: block; }
+#like-thinkgrow:checked ~ .main-container .fav-thinkgrow { display: block; }
+#like-hieuvetraitim:checked ~ .main-container .fav-hieuvetraitim { display: block; }
+#like-nhagiakim:checked ~ .main-container .fav-nhagiakim { display: block; }
+#like-thinkingfast:checked ~ .main-container .fav-thinkingfast { display: block; }
+#like-atomichabits:checked ~ .main-container .fav-atomichabits { display: block; }
+#like-dacnhantam:checked ~ .main-container .fav-dacnhantam { display: block; }
+#like-kheoannoi:checked ~ .main-container .fav-kheoannoi { display: block; }
+
+#like-doraemon:checked ~ .main-container .empty-wishlist,
+#like-conan:checked ~ .main-container .empty-wishlist,
+#like-harry:checked ~ .main-container .empty-wishlist,
+#like-richdad:checked ~ .main-container .empty-wishlist,
+#like-psychology:checked ~ .main-container .empty-wishlist,
+#like-thinkgrow:checked ~ .main-container .empty-wishlist,
+#like-hieuvetraitim:checked ~ .main-container .empty-wishlist,
+#like-nhagiakim:checked ~ .main-container .empty-wishlist,
+#like-thinkingfast:checked ~ .main-container .empty-wishlist,
+#like-atomichabits:checked ~ .main-container .empty-wishlist,
+#like-dacnhantam:checked ~ .main-container .empty-wishlist,
+#like-kheoannoi:checked ~ .main-container .empty-wishlist {
+    display: none;
+}
+
+.empty-wishlist {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    width: 100%;
+}
+
+.empty-wishlist p {
+    color: var(--text-muted);
+}

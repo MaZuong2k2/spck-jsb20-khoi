@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 20px 80px 20px;
+    position: relative;
+}
+
+.feedback-form {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    z-index: 1;
+}
+
+form > div {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+.rating-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.star-rating input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.star-rating label {
+    font-size: 2rem;
+    color: #dcdcdc;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    margin-bottom: 0;
+}
+
+.star-rating input[type="radio"]:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #ffca28;
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 12px 14px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #333333;
+    outline: none;
+    resize: vertical;
+}
+
+textarea::placeholder {
+    color: #a0a0a0;
+}
+
+textarea:focus {
+    border-color: #ff5722;
+    box-shadow: 0 0 0 3px rgba(255, 87, 34, 0.15);
+}
+
+form > div:last-child {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    margin-bottom: 0;
+}
+
+.button {
+    flex: 1;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+#sendidea {
+    background-color: #ff5722;
+    color: #ffffff;
+}
+
+#sendidea:hover {
+    background-color: #e64a19;
+}
+
+#sendidea:active {
+    transform: scale(0.98);
+}
+
+#back {
+    background-color: #949ca5;
+    color: #ffffff;
+}
+
+#back:hover {
+    background-color: #7b838c;
+}
+
+#back:active {
+    transform: scale(0.98);
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.modal-box {
+    background-color: #ffffff;
+    max-width: 400px;
+    width: 90%;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transform: translateY(-20px);
+    transition: all 0.3s ease;
+}
+
+.success-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+.modal-box h3 {
+    color: #1a1a1a;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.modal-box p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.btn-close-modal {
+    display: inline-block;
+    width: 100%;
+    padding: 12px 0;
+    background-color: #ff5722;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(255, 87, 34, 0.2);
+    transition: background-color 0.2s;
+}
+
+.btn-close-modal:hover {
+    background-color: #e64a19;
+}
+
+#success-modal:target {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+#success-modal:target .modal-box {
+    transform: translateY(0);
+}
+
+.footerbox {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #222;
+    padding: 15px 0;
+    text-align: center;
+    z-index: 999;
+}
+
+.footerbox p {
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+}

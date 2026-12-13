@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hỗ trợ - AK Library</title>
+    <link rel="stylesheet" href="./css/helpPage.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./Icon/favicon-32x32.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AK Library</a>
+            <div class="nav-links">
+                <a href="./mainPage.html">Trang chủ</a>
+                <a href="./introPage.html">Giới thiệu app</a>
+                <a href="./ideaPage.html">Góp ý</a>
+                <a href="./registerPage.html"> Đăng xuất</a>
+                <input type="checkbox" id="dark-mode-toggle" class="hide-dark-check">
+                <label for="dark-mode-toggle" class="theme-switch-btn"></label>
+            </div>
+        </div>
+    </nav>
+
+    <header>BÁO CÁO SỰ CỐ</header>
+
+    <form class="help-box" action="#success-modal" method="GET">
+        <div class="report-type">
+            <label>Điều muốn báo cáo:</label>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="reportType" value="loi" checked onchange="toggleReportType()"> Báo cáo Lỗi
+                </label>
+                <label>
+                    <input type="radio" name="reportType" value="nguoidung" onchange="toggleReportType()"> Báo cáo Người dùng
+                </label>
+            </div>
+        </div>
+
+        <div class="report-content">
+            <label id="contentLabel">Chi tiết lỗi gặp phải:</label>
+            <textarea id="contentText" placeholder="Vui lòng mô tả chi tiết lỗi" required></textarea>
+        </div>
+
+        <button class="btn-submit" type="submit">Gửi báo cáo</button>
+        
+        <div id="success-modal" class="modal-overlay">
+            <div class="modal-box">
+                <div class="success-icon">🎉</div>
+                <h3>Báo cáo thành công!</h3>
+                <p>Cảm ơn bạn đã thông báo cho chúng tôi về lỗi của bạn . Lỗi sẽ được giải quyết sớm nhất có thể </p>
+                <button class="btn-close-modal" onclick="history.back()">Đóng & Quay lại</button>
+            </div>
+        </div>
+    </form>
+
+    <footer>
+        <p>@ 2026 AK Library</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hỗ trợ - AK Library</title>
+    <link rel="stylesheet" href="./css/ideaPage.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./Icon/favicon-32x32.png">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AK Library</a>
+            <div class="nav-links">
+                <a href="./mainPage.html">Trang chủ</a>
+                <a href="./introPage.html">Giới thiệu app</a>
+                <a href="./helpPage.html"> Hỗ trợ </a>
+                <a href="./registerPage.html"> Đăng xuất </a>
+                <input type="checkbox" id="dark-mode-toggle" class="hide-dark-check">
+                <label for="dark-mode-toggle" class="theme-switch-btn"></label>
+            </div>
+        </div>
+    </nav>
+
+    <header> GÓP Ý CẢI THIỆN WEB </header>
+
+    <form class="idea-box" action="#success-modal" method="GET">
+        <div class="report-content">
+            <label id="contentLabel">Tính năng bạn muốn web thêm vào:</label>
+            <textarea id="contentText" placeholder="Vui lòng mô tả chi tiết tính năng giúp web" required></textarea>
+        </div>
+        <div>
+            <button class="btn-submit" type="submit">Gửi ý kiến</button>
+        </div>
+    </form>
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="success-icon">🎉</div>
+            <h3>Gửi ý kiến thành công!</h3>
+            <p>Cảm ơn bạn đã góp ý cho chúng tôi về ý tưởng của bạn . Tính năng sẽ sớm được thêm vào  </p>
+            <button class="btn-close-modal" onclick="history.back()">Đóng & Quay lại</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>@ 2026 AK Library</p>
+    </footer>
+</body>
+</html>

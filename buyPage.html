@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang thanh toán</title>
+    <link rel="stylesheet" href="./css/buyPage.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./Icon/favicon-32x32.png">
+</head>
+<body>
+
+    <header>Thanh toán đơn hàng</header>
+    
+    <form class="checkout-form" action="#success-modal" method="GET">
+        
+        <div class="form-group">
+            <label>Họ và tên:</label>
+            <input type="text" id="fullname" placeholder="Nhập họ và tên của bạn" required>
+        </div>
+
+        <div class="form-group">
+            <label>Địa chỉ nhận sách:</label>
+            <textarea id="address" rows="3" placeholder="Nhập địa chỉ giao hàng chi tiết" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Phương thức thanh toán:</label>
+            <div class="payment-methods">
+                
+                <input type="radio" name="payment" id="method-cod" checked>
+                <label for="method-cod" class="method-card">
+                    <span class="method-icon">📦</span>
+                    <span class="method-name">Thanh toán COD (Khi nhận hàng)</span>
+                </label>
+
+                <input type="radio" name="payment" id="method-bank">
+                <label for="method-bank" class="method-card">
+                    <span class="method-icon">💳</span>
+                    <span class="method-name">Chuyển khoản ngân hàng</span>
+                </label>
+
+            </div>
+        </div>
+
+        <div class="price-box">
+            <span>Số tiền cần thanh toán:</span>
+            <strong>100.000đ</strong>
+        </div>
+
+        <div class="action-buttons">
+            <button type="submit" id="buy">Thanh toán</button>
+            <input type="button" id="back" value="Hủy" onclick="history.back()">
+        </div>
+    </form>
+
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="success-icon">🎉</div>
+            <h3>Thanh toán thành công!</h3>
+            <p>Cảm ơn bạn đã mua sách tại <strong>AK Library</strong>. Đơn hàng của bạn đang được xử lý.</p>
+            <button class="btn-close-modal" onclick="history.back()">Đóng & Quay lại</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>@ 2026 AK Library</p>
+    </footer>
+
+</body>
+</html>

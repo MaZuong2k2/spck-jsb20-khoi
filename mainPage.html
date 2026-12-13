@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="./css/mainPage.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./Icon/favicon-32x32.png">
+</head>
+<body>
+    <input type="checkbox" id="like-doraemon" class="hide-like-check">
+    <input type="checkbox" id="like-conan" class="hide-like-check">
+    <input type="checkbox" id="like-harry" class="hide-like-check">
+    <input type="checkbox" id="like-richdad" class="hide-like-check">
+    <input type="checkbox" id="like-psychology" class="hide-like-check">
+    <input type="checkbox" id="like-thinkgrow" class="hide-like-check">
+    <input type="checkbox" id="like-hieuvetraitim" class="hide-like-check">
+    <input type="checkbox" id="like-nhagiakim" class="hide-like-check">
+    <input type="checkbox" id="like-thinkingfast" class="hide-like-check">
+    <input type="checkbox" id="like-atomichabits" class="hide-like-check">
+    <input type="checkbox" id="like-dacnhantam" class="hide-like-check">
+    <input type="checkbox" id="like-kheoannoi" class="hide-like-check">
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AK Library</a>
+            <div class="nav-links">
+                <a href="./introPage.html">Giới thiệu app</a>
+                <a href="./helpPage.html">Hỗ trợ</a>
+                <a href="./ideaPage.html">Góp ý</a>
+                <a href="./registerPage.html">Đăng xuất</a>
+                <input type="checkbox" id="dark-mode-toggle" class="hide-dark-check">
+                <label for="dark-mode-toggle" class="theme-switch-btn"></label>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-container">
+                <div class="category-item wishlist-section">
+            <input type="checkbox" id="cat-yeu-thich" checked>
+            <label for="cat-yeu-thich" class="category-header">❤️ Sách yêu thích</label>
+            <div class="category-content">
+                <div class="empty-wishlist">
+                    <p>Bạn chưa chọn được sách yêu thích</p>
+                </div>
+                <div class="book-grid">
+                    <div class="book-card fav-doraemon"><span class="badge badge-hot">Bán chạy</span><a href="./Doraemon.html"><img src="./Image/Doraemon.jpg" alt="Doraemon"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-conan"><span class="badge badge-new">Mới</span><a href="./Conan.html"><img src="./Image/Conan.jpg" alt="Conan"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-harry"><span class="badge badge-read">Nên đọc</span><a href="./HarryPotter.html"><img src="./Image/HarryPotter.jpg" alt="Harry Potter"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-richdad"><span class="badge badge-read">Nên đọc</span><a href="./RichDadPoorDad.html"><img src="./Image/ChaGiauChaNgheo.jpg" alt="Cha Giàu"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-psychology"><span class="badge badge-hot">Bán chạy</span><a href="./TamLyHocVeTien.html"><img src="./Image/TamLyHocVeTien.jpg" alt="Tâm Lý"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-thinkgrow"><span class="badge badge-new">Mới</span><a href="./ThinkAndGrowRich.html"><img src="./Image/ThinkAndGrowRich.jpg" alt="Nghĩ Giàu"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-hieuvetraitim"><span class="badge badge-suggest">Đề xuất</span><a href="./HieuVeTraiTim.html"><img src="./Image/HieuVeTraiTim.jpg" alt="Hiểu Về TT"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-nhagiakim"><span class="badge badge-hot">Bán chạy</span><a href="./NhaGiaKim.html"><img src="./Image/NhaGiaKim.jpg" alt="Nhà Giả Kim"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-thinkingfast"><span class="badge badge-sale">Ưu đãi</span><a href="./ThinkingFastAndSlow.html"><img src="./Image/ThinkingFastAndSlow.jpg" alt="Tư Duy"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-atomichabits"><span class="badge badge-new">Mới</span><a href="./AtomicHabits.html"><img src="./Image/AtomicHabits.jpg" alt="Thói Quen"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-dacnhantam"><span class="badge badge-suggest">Đề xuất</span><a href="./DacNhanTam.html"><img src="./Image/DacNhanTam.jpg" alt="Đắc Nhân Tâm"></a><div class="book-price">100.000đ</div></div>
+                    <div class="book-card fav-kheoannoi"><span class="badge badge-read">Nên đọc</span><a href="./KheoAnNoi.html"><img src="./Image/KheoAnNoi.jpg" alt="Khéo Ăn Nói"></a><div class="book-price">100.000đ</div></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-item">
+            <input type="checkbox" id="cat-giai-tri" checked>
+            <label for="cat-giai-tri" class="category-header">Giải trí (Truyện tranh)</label>
+            <div class="category-content">
+                <div class="book-grid">
+                    <div class="book-card">
+                        <span class="badge badge-hot">Bán chạy</span>
+                        <a href="./Doraemon.html"><img src="./Image/Doraemon.jpg" alt="Doraemon"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-doraemon" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-new">Mới</span>
+                        <a href="./Conan.html"><img src="./Image/Conan.jpg" alt="Conan"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-conan" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-read">Nên đọc</span>
+                        <a href="./HarryPotter.html"><img src="./Image/HarryPotter.jpg" alt="Harry Potter"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-harry" class="heart-btn"></label></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-item">
+            <input type="checkbox" id="cat-kinh-te">
+            <label for="cat-kinh-te" class="category-header">Kinh tế - Tài chính</label>
+            <div class="category-content">
+                <div class="book-grid">
+                    <div class="book-card">
+                        <span class="badge badge-read">Nên đọc</span>
+                        <a href="./RichDadPoorDad.html"><img src="./Image/ChaGiauChaNgheo.jpg" alt="Cha Giàu Cha Nghèo"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-richdad" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-hot">Bán chạy</span>
+                        <a href="./TamLyHocVeTien.html"><img src="./Image/TamLyHocVeTien.jpg" alt="Tâm Lý Học Về Tiền"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-psychology" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-new">Mới</span>
+                        <a href="./ThinkAndGrowRich.html"><img src="./Image/ThinkAndGrowRich.jpg" alt="Nghĩ Giàu Làm Giàu"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-thinkgrow" class="heart-btn"></label></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-item">
+            <input type="checkbox" id="cat-doi-song">
+            <label for="cat-doi-song" class="category-header">Đời sống</label>
+            <div class="category-content">
+                <div class="book-grid">
+                    <div class="book-card">
+                        <span class="badge badge-suggest">Đề xuất</span>
+                        <a href="./HieuVeTraiTim.html"><img src="./Image/HieuVeTraiTim.jpg" alt="Hiểu Về Trái Tim"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-hieuvetraitim" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-hot">Bán chạy</span>
+                        <a href="./NhaGiaKim.html"><img src="./Image/NhaGiaKim.jpg" alt="Nhà Giả Kim"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-nhagiakim" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-sale">Ưu đãi</span>
+                        <a href="./ThinkingFastAndSlow.html"><img src="./Image/ThinkingFastAndSlow.jpg" alt="Tư Duy Nhanh Và Chậm"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-thinkingfast" class="heart-btn"></label></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-item">
+            <input type="checkbox" id="cat-ky-nang">
+            <label for="cat-ky-nang" class="category-header">Kỹ năng sống</label>
+            <div class="category-content">
+                <div class="book-grid">
+                    <div class="book-card">
+                        <span class="badge badge-new">Mới</span>
+                        <a href="./AtomicHabits.html"><img src="./Image/AtomicHabits.jpg" alt="Atomic Habits"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-atomichabits" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-suggest">Đề xuất</span>
+                        <a href="./DacNhanTam.html"><img src="./Image/DacNhanTam.jpg" alt="Đắc Nhân Tâm"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-dacnhantam" class="heart-btn"></label></div>
+                    </div>
+                    <div class="book-card">
+                        <span class="badge badge-read">Nên đọc</span>
+                        <a href="./KheoAnNoi.html"><img src="./Image/KheoAnNoi.jpg" alt="Khéo Ăn Nói"></a>
+                        <div class="card-footer"><div class="book-price">100.000đ</div><label for="like-kheoannoi" class="heart-btn"></label></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>@ 2026 AK Library</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegisterPage</title>
+    <link rel="stylesheet" href="./css/registerPage.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./Icon/favicon-32x32.png">
+</head>
+<body>
+    <header> AK LIBRARY </header>
+    <div class="form-container">
+        <div class="form-box">
+            <h2>Đăng Ký Tài Khoản</h2>
+            <form action="./loginPage.html" method="GET" oninput="confirm_password.setCustomValidity(confirm_password.value != password.value ? 'Mật khẩu xác nhận không khớp!' : '')">
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" name="username" minlength="6" maxlength="18" placeholder="Nhập từ 6 đến 18 kí tự" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" name="email" placeholder="Nhập địa chỉ email" required>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" id="password" minlength="6" maxlength="18" placeholder="Nhập từ 6 đến 18 kí tự" required>
+                </div>
+                <div class="input-group">
+                    <label>Confirm password</label>
+                    <input type="password" name="confirm_password" id="confirm_password" minlength="6" maxlength="18" placeholder="Nhập lại mật khẩu" required>
+                </div>
+                <button type="submit" class="btn-submit" >Đăng Ký</button>
+            </form>
+            <p> đã có tài khoản ? </p> <a href="./loginPage.html"> Đăng nhập tại đây </a>
+        </div>
+    </div>
+    <div class="footerbox">
+        <footer>
+            <p>Khám phá hàng ngàn tựa sách hay và kết nối cùng cộng đồng mọt sách ngay hôm nay 
+            tại AK Library</p>
+        </footer>
+    </div>
+</body>
+</html>
